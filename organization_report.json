@@ -1,0 +1,49 @@
+{
+  "timestamp": "2025-10-03T10:49:48.282660",
+  "source_directory": "test_files",
+  "target_directory": "test_files\\organized",
+  "configuration": {
+    "organize_by_date": false,
+    "organize_by_type": true,
+    "organize_by_size": false,
+    "remove_duplicates": true,
+    "create_shortcuts": false,
+    "min_file_size": 0,
+    "max_file_size": Infinity,
+    "excluded_extensions": [
+      ".tmp",
+      ".log",
+      ".cache"
+    ],
+    "excluded_folders": [
+      "System Volume Information",
+      "$RECYCLE.BIN",
+      ".git"
+    ],
+    "date_format": "%Y/%m",
+    "size_categories": {
+      "Small": 1048576,
+      "Medium": 104857600,
+      "Large": Infinity
+    }
+  },
+  "statistics": {
+    "files_processed": 5,
+    "files_moved": 5,
+    "duplicates_found": 0,
+    "errors": 0,
+    "categories_created": 4
+  },
+  "duplicates": [],
+  "categories": [
+    "Documents",
+    "Images",
+    "Videos",
+    "Audio",
+    "Archives",
+    "Code",
+    "Spreadsheets",
+    "Presentations",
+    "Executables"
+  ]
+}
